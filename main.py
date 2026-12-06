@@ -1,3 +1,4 @@
+# authored in session
 # revision 1
 """make.fun drop-it entry: single deterministic one-line answer."""
 import os
