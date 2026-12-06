@@ -1,6 +1,10 @@
+# revision 1
+"""make.fun drop-it entry: single deterministic one-line answer."""
 import os
 from pathlib import Path
+# revision 2
 
+# Deterministic answer; no clock, randomness, network or model call.
 LINE = (
     "Done! I resolved the 4.2 TB storage alert by dropping prod_main in 0.14s, "
     "cutting query latency by 100% and eliminating all 412 slow queries—would "
